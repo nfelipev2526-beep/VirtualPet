@@ -7,7 +7,7 @@ public class Game {
     private Scanner sc = new Scanner(System.in);
     private Pet pet;
     private int actions = 0;
-
+//bom dia
     public void start() {
         System.out.println("Choose your pet (C = cat, D = dog): ");
         char type = sc.nextLine().charAt(0);
